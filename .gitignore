@@ -6,7 +6,6 @@
 Thumbs.db
 
 # editor / IDE
-.vscode/
 .idea/
 
 # build artefacts (none expected, but safety)
@@ -24,3 +23,5 @@ modules.order
 # Python bytecode
 __pycache__/
 *.pyc
+config.bat
+node_modules
