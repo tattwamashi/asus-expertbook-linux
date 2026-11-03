@@ -16,6 +16,8 @@ import subprocess
 import shutil
 import time
 
+import utils.transport
+import utils.session
 os.environ["LC_ALL"] = "C"
 
 SPEAKER = "platform::mute"
